@@ -15,6 +15,7 @@ All notable changes to this proprietary project are recorded here.
 - Fictional company fixtures and sanitized NX CREA pilot.
 - Security policy, repository threat model, prompt-injection blocking, secret scanning, and package-integrity validation.
 - Installation, usage, update, recovery, private-release, and CI preparation.
+- Public evaluation README, proprietary controlled-use notice, Git-backed marketplace, contributor policy, Michael installation guide, and release notes.
 
 ### Changed
 

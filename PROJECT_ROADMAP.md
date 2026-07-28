@@ -11,6 +11,6 @@
 | 6 | Security and validation | Threat model, secret controls, package validator |
 | 7 | Controlled testing | Fictional companies and sanitized NX CREA pilot |
 | 8 | Continuity and evolution | Recovery and read-only monthly review |
-| 9 | Packaging | Installable plugin/complementary system, private-release readiness |
+| 9 | Packaging | Installable plugin/complementary system and public evaluation release |
 
-External deployment and GitHub publication require separate explicit approval.
+External deployment and universal plugin-directory submission require separate explicit approval.

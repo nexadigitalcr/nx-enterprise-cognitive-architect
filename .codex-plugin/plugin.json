@@ -5,6 +5,9 @@
   "author": {
     "name": "NX CREA AI Solutions"
   },
+  "homepage": "https://github.com/nexadigitalcr/nx-enterprise-cognitive-architect",
+  "repository": "https://github.com/nexadigitalcr/nx-enterprise-cognitive-architect",
+  "license": "Proprietary",
   "keywords": [
     "enterprise-ai",
     "cognitive-architecture",
@@ -18,6 +21,7 @@
     "longDescription": "Discovers a company, recommends a minimal governed cognitive architecture, generates an isolated company system, adapts it to Codex, validates it, and creates continuity.",
     "developerName": "NX CREA AI Solutions",
     "category": "Productivity",
+    "websiteURL": "https://github.com/nexadigitalcr/nx-enterprise-cognitive-architect",
     "capabilities": [
       "Read-only environment inspection",
       "Adaptive enterprise discovery",

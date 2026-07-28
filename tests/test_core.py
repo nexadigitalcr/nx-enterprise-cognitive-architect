@@ -77,6 +77,7 @@ class DiscoveryTests(unittest.TestCase):
 
         state = build_discovery_state(company)
 
+        self.assertEqual(state["phase"], "enterprise_discovery")
         self.assertIn("mission", state["documented_fields"])
         self.assertNotEqual(state["next_question"]["field"], "mission")
 

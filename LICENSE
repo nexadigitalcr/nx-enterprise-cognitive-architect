@@ -1,0 +1,22 @@
+NX CREA AI SOLUTIONS PROPRIETARY CONTROLLED-USE LICENSE
+
+Copyright (c) 2026 NX CREA AI Solutions. All rights reserved.
+
+This repository is publicly visible solely for evaluation, controlled testing,
+installation, and authorized collaboration.
+
+No permission is granted to commercially redistribute, resell, rebrand,
+sublicense, or incorporate this software, methodology, schemas, Skills,
+templates, adapters, documentation, or source code into competing products
+without prior written authorization from NX CREA AI Solutions.
+
+Authorized users may clone and run the software for evaluation and controlled
+testing. Contributions do not transfer ownership of the project core.
+
+Client-specific systems generated with this software must remain isolated from
+the Architect core. Secrets, credentials, client data, and private operational
+memory must not be committed to this repository.
+
+THE SOFTWARE IS PROVIDED FOR CONTROLLED EVALUATION WITHOUT WARRANTY OF
+PRODUCTION READINESS, REGULATORY COMPLIANCE, OR FITNESS FOR A PARTICULAR
+PURPOSE.

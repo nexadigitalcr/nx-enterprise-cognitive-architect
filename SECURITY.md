@@ -16,7 +16,7 @@ This policy applies to the complete NX Enterprise Cognitive Architect repository
 
 ## Reporting
 
-Security findings must be reported privately to NX CREA AI Solutions. Public disclosure, public issue creation, or external transmission is not authorized.
+Security findings involving secrets, client isolation, approval bypass, or exploitable vulnerabilities must be reported privately to NX CREA AI Solutions before public disclosure.
 
 ## Severity
 

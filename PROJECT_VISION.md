@@ -28,5 +28,5 @@ The initial model is an internal commercial implementation service operated by N
 - Proprietary foundation models.
 - Unsupervised production changes.
 - Automatic authentication or deployment.
-- Public distribution.
+- Open-source licensing or unrestricted commercial reuse.
 - Autonomous durable-memory promotion.

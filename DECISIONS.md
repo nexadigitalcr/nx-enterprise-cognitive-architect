@@ -3,7 +3,12 @@
 ## ADR-001 — Ownership and distribution
 
 - **Status:** Accepted
-- **Decision:** NX CREA AI Solutions owns the complete core. Initial repository and implementation are private and proprietary.
+- **Decision:** NX CREA AI Solutions owns the complete core. The repository is publicly visible for evaluation, controlled testing, installation, and collaboration under proprietary controlled-use terms.
+
+## ADR-009 — Public evaluation distribution
+
+- **Status:** Accepted
+- **Decision:** Publish version `0.1.0` through a public GitHub repository and Git-backed Codex marketplace. Public visibility does not grant open-source or unrestricted commercial rights.
 
 ## ADR-002 — Canonical language
 

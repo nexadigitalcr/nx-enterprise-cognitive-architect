@@ -5,7 +5,7 @@
 **Document version:** `0.1.0`
 **Document status:** Approved for implementation
 **Owner:** NX CREA AI Solutions
-**Approved by:** José Méndez
+**Approved by:** NX CREA AI Solutions product owner
 **Approval date:** 2026-07-27
 **Canonical language:** English
 **Original file name:** `NX ENTERPRISE COGNITIVE ARCHITECT.md`
@@ -15,7 +15,7 @@
 **Working name:** NX Enterprise Cognitive Architect
 **Spanish name:** Arquitecto Cognitivo Empresarial NX
 **Project type:** Platform-agnostic enterprise cognitive-system architect
-**Initial implementation:** Local repository operated with Jarvis
+**Initial implementation:** Local repository operated by authorized NX CREA personnel
 **Future distribution:** Plugin, installable Skill package, managed NX CREA service, or SaaS
 
 ---
@@ -1423,7 +1423,7 @@ NX CREA provides a strong test case because it includes:
 * Continuity processes.
 * Monthly reviews.
 
-Jarvis and the existing NX CREA continuity repository should be treated as reference material and an existing implementation case.
+The existing NX CREA reference system and continuity repository should be treated as reference material and an existing implementation case.
 
 They must not be copied blindly into the generic Architect.
 
@@ -1431,7 +1431,7 @@ The project should extract reusable principles while separating:
 
 * Universal architecture.
 * NX CREA templates.
-* Jarvis-specific identity.
+* Reference-system-specific identity.
 * Codex-specific implementation.
 * Client-specific data.
 
@@ -1439,7 +1439,7 @@ The project should extract reusable principles while separating:
 
 # 32. REQUIRED INITIAL DELIVERABLES
 
-Jarvis should begin this project by creating, inside the selected folder and only after reviewing the approved scope:
+The authorized NX CREA operator should begin this project by creating, inside the selected folder and only after reviewing the approved scope:
 
 1. `README.md`
 2. `PROJECT_VISION.md`
@@ -1471,20 +1471,20 @@ It should also propose the internal folder structure for:
 * Research.
 * Client-generated packages.
 
-Jarvis must present the proposed structure before generating the full system.
+The authorized NX CREA operator must present the proposed structure before generating the full system.
 
 ---
 
-# 33. INITIAL INSTRUCTION TO JARVIS
+# 33. INITIAL INSTRUCTION TO THE AUTHORIZED NX CREA OPERATOR
 
-Jarvis must treat this document as the approved MVP definition of the NX Enterprise Cognitive Architect project.
+The authorized NX CREA operator must treat this document as the approved MVP definition of the NX Enterprise Cognitive Architect project.
 
 Before creating the implementation:
 
 1. Read this entire document.
 2. Inspect the selected folder in read-only mode.
 3. Identify existing files and conflicts.
-4. Review the Jarvis Continuity repository only as a reference implementation.
+4. Review the existing NX CREA continuity repository only as a reference implementation.
 5. Separate generic architecture from NX CREA-specific or Codex-specific elements.
 6. Identify technical and architectural questions that require research.
 7. Produce an implementation proposal.
@@ -1495,15 +1495,15 @@ Before creating the implementation:
 12. Identify unresolved design decisions.
 13. Wait for explicit approval before creating or modifying project files.
 
-Jarvis must not begin coding a SaaS application.
+The operator must not begin coding a SaaS application.
 
-Jarvis must not prematurely generate dozens of agents.
+The operator must not prematurely generate dozens of agents.
 
-Jarvis must not install third-party Skills.
+The operator must not install third-party Skills.
 
-Jarvis must not connect accounts.
+The operator must not connect accounts.
 
-Jarvis must not modify the existing continuity repository.
+The operator must not modify the existing continuity repository.
 
 The first objective is to create the methodology, canonical architecture, internal Skills, governance, and platform-adapter standards required to build the Architect correctly.
 

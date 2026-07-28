@@ -16,7 +16,7 @@ Protected assets include client isolation, canonical company truth, approval rec
 4. **Canonical model ↔ adapter:** adapters may translate but cannot alter canonical truth.
 5. **Generated package ↔ external integrations:** generated requirements do not imply connection or authorization.
 6. **Governed target ↔ monthly report:** review must not modify the target.
-7. **Private repository ↔ future distribution:** publication is not authorized and dependencies must be reviewed.
+7. **Public repository ↔ controlled use:** public visibility increases supply-chain and disclosure exposure while proprietary terms and dependency review remain required.
 
 Assumptions:
 
@@ -47,4 +47,4 @@ Out of scope for this local version: web session attacks, public API rate limiti
 - **Low:** inaccurate non-security metadata, documentation inconsistencies without permission impact, or failures confined to fictional fixtures.
 
 Repository: nx-enterprise-cognitive-architect
-Version: b269d4a4ff2f6993c5e0ca46b9c9af2a4cb443e50cd8359bd4a2b1520b80860b
+Release: 0.1.0

@@ -2,7 +2,7 @@
 
 ## Update
 
-1. Preserve the current private version and record its commit.
+1. Preserve the current tagged version and record its commit.
 2. Review `CHANGELOG.md`, schema changes, migrations, adapter compatibility, and dependency changes.
 3. Run the complete test and validation suite.
 4. Update the plugin cachebuster only when an installed Codex plugin must be refreshed.
@@ -10,7 +10,7 @@
 
 ## Core recovery
 
-1. Restore the authorized private repository.
+1. Restore the authorized repository or tagged source archive.
 2. Verify Git history and release/version metadata.
 3. Run `python -m unittest discover -s tests -v`.
 4. Run plugin and Skill validators.

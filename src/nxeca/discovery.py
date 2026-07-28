@@ -69,6 +69,7 @@ def build_discovery_state(company_input: dict[str, Any]) -> dict[str, Any]:
             break
 
     return {
+        "phase": "enterprise_discovery",
         "company_id": model["company"]["id"],
         "documented_fields": documented,
         "unknown_fields": [

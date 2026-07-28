@@ -19,3 +19,10 @@
 - **Status:** Open before operational installation.
 - **Required:** Refresh official Codex capability, plugin installation, automation, memory, subagent, and MCP documentation before connecting a production environment.
 - **Architectural consequence:** The adapter manifest labels environment-dependent features rather than claiming them as configured or functional.
+
+## R-004 — Git-backed Codex marketplace distribution
+
+- **Date reviewed:** 2026-07-27.
+- **Primary source:** `https://developers.openai.com/plugins/build/plugins`.
+- **Verified facts:** Codex supports GitHub shorthand with `codex plugin marketplace add owner/repo --ref main`; repo marketplaces use `.agents/plugins/marketplace.json`; installed Skills become available in a new session.
+- **Architectural consequence:** Public version `0.1.0` includes a Git-backed `nxcrea-public` marketplace and does not claim universal-directory publication.

@@ -11,13 +11,13 @@
 - Phase 6: security controls, validation, threat model, secret scan, and document-injection blocking.
 - Phase 7: four fictional companies and one sanitized NX CREA pilot.
 - Phase 8: continuity, integrity-aware recovery, and strict read-only monthly review.
-- Phase 9: plugin manifest, modular Skills, CLI packaging, CI recommendation, and private-release preparation.
+- Phase 9: plugin manifest, modular Skills, Git-backed marketplace, CLI packaging, CI recommendation, and public proprietary-release preparation.
 
 ## Verification evidence
 
 - Python compilation: exit `0`.
 - Unit and integration tests: `23/23` passed.
-- Repository verifier: `0` issues; `10` JSON files and `6` Skills structurally validated.
+- Repository verifier: `0` issues; `11` JSON files and `6` Skills structurally validated.
 - Official Codex plugin validator: passed.
 - Official Skill validator: `6/6` passed.
 - Git diff whitespace check: passed.
@@ -25,7 +25,7 @@
 ## Controlled external pilot
 
 - Fixture: `examples/pilots/nxcrea-sanitized.json`.
-- Output: `C:\Users\USUARIO\Downloads\nxeca-controlled-validation-20260727\nxcrea-sanitized-cognitive-system`.
+- Output: external controlled-validation workspace outside the Architect core.
 - Canonical digest: `a54c4a46d6d90dd8ace5c8bf93b65793869685a0ecf25d16c23cd3f29a66177e`.
 - Generated package digest: `fdcb21a5352f82db8a35105942995cf0811fd9a38a72e071ba29f0b7d7fa6277`.
 - Structural validation issues: `0`.
@@ -34,12 +34,10 @@
 
 ## Human approval still required
 
-- Installing or activating the plugin in an operational NX CREA environment.
 - Authenticating services or connecting accounts, MCP servers, connectors, or real data.
 - Deploying or changing permissions.
 - Using real client-sensitive information.
-- Creating a remote repository or publishing to GitHub.
-- Public distribution, licensing terms, or marketplace publication.
+- Universal-directory submission or broader commercial licensing terms.
 
 ## Unsupported or not verified as operational
 

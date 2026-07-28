@@ -8,4 +8,4 @@ The repository root is the proprietary plugin source.
 - `pyproject.toml` exposes the optional `nxeca` local command.
 - `scripts/verify_repository.py` is the release gate.
 
-Version `0.1.0` is prepared for private source distribution and local execution. No marketplace entry, remote repository, plugin installation, authentication, deployment, or public release is part of this preparation.
+Version `0.1.0` supports public GitHub evaluation distribution through the repository marketplace. It does not include universal-directory submission, authentication, external deployment, or automatic production connection.

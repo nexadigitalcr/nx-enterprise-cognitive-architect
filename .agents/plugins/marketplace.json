@@ -1,0 +1,21 @@
+{
+  "name": "nxcrea-public",
+  "interface": {
+    "displayName": "NX CREA Public Plugins"
+  },
+  "plugins": [
+    {
+      "name": "nx-enterprise-cognitive-architect",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nexadigitalcr/nx-enterprise-cognitive-architect.git",
+        "ref": "v0.1.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
