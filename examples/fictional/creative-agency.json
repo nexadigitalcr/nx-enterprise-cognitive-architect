@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "id": "fictional-creative-agency",
+    "official_name": "Fictional Creative Agency",
+    "industry": "Creative Services",
+    "markets": ["Remote"]
+  },
+  "stakeholders": [
+    {
+      "id": "agency-owner",
+      "name": "Taylor Example",
+      "role": "Owner",
+      "authority": ["approve_architecture", "approve_external_content"]
+    }
+  ],
+  "documents": [
+    {
+      "id": "agency-style-guide",
+      "title": "Fictional Style Guide",
+      "classification": "approved_operational",
+      "authority": "agency-owner",
+      "facts": {
+        "mission": "Create clear, useful campaigns without invented claims."
+      }
+    }
+  ],
+  "processes": [
+    {
+      "id": "campaign-brief-process",
+      "objective": "Prepare campaign briefs"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "campaign-brief-drafting",
+      "objective": "Draft campaign briefs from approved evidence",
+      "frequency": "recurring",
+      "procedure_defined": true,
+      "ordered_states": false,
+      "external_action": false,
+      "scheduled": false,
+      "risk": "low",
+      "requires_persistent_specialization": false,
+      "temporary_delegation": false
+    }
+  ],
+  "governance": {
+    "approval_levels": ["read_only", "recommendation", "draft", "explicit_approval"]
+  }
+}

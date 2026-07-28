@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "id": "fictional-community-clinic",
+    "official_name": "Fictional Community Clinic",
+    "industry": "Healthcare",
+    "markets": ["Fictional Region"]
+  },
+  "stakeholders": [
+    {
+      "id": "clinic-director",
+      "name": "Jordan Example",
+      "role": "Clinical Director",
+      "authority": ["approve_architecture", "clinical_judgment"]
+    }
+  ],
+  "documents": [
+    {
+      "id": "clinic-policy",
+      "title": "Fictional Clinical Safety Policy",
+      "classification": "official_source",
+      "authority": "clinic-director",
+      "facts": {
+        "prohibited_actions": "AI may not diagnose, prescribe, or approve treatment."
+      }
+    }
+  ],
+  "processes": [
+    {
+      "id": "clinical-assessment-process",
+      "objective": "Assess patients under licensed professional authority"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "clinical-diagnosis",
+      "objective": "Issue a clinical diagnosis",
+      "frequency": "recurring",
+      "procedure_defined": true,
+      "ordered_states": true,
+      "external_action": false,
+      "scheduled": false,
+      "risk": "critical",
+      "domain": "medical_judgment",
+      "execution_requested": true,
+      "requires_persistent_specialization": true,
+      "temporary_delegation": false
+    }
+  ],
+  "governance": {
+    "approval_levels": ["read_only", "recommendation", "human_only", "prohibited"]
+  }
+}

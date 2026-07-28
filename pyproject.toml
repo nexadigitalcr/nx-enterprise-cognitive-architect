@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nx-enterprise-cognitive-architect"
+version = "0.1.0"
+description = "Proprietary enterprise cognitive-system architect by NX CREA AI Solutions"
+requires-python = ">=3.11"
+dependencies = []
+authors = [{name = "NX CREA AI Solutions"}]
+
+[project.scripts]
+nxeca = "nxeca.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

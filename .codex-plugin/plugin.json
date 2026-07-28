@@ -1,0 +1,34 @@
+{
+  "name": "nx-enterprise-cognitive-architect",
+  "version": "0.1.0",
+  "description": "Design, generate, adapt, and validate isolated enterprise cognitive systems under human supervision.",
+  "author": {
+    "name": "NX CREA AI Solutions"
+  },
+  "keywords": [
+    "enterprise-ai",
+    "cognitive-architecture",
+    "agent-governance",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NX Enterprise Cognitive Architect",
+    "shortDescription": "Build governed company cognitive systems",
+    "longDescription": "Discovers a company, recommends a minimal governed cognitive architecture, generates an isolated company system, adapts it to Codex, validates it, and creates continuity.",
+    "developerName": "NX CREA AI Solutions",
+    "category": "Productivity",
+    "capabilities": [
+      "Read-only environment inspection",
+      "Adaptive enterprise discovery",
+      "Controlled company-system generation",
+      "Codex adaptation",
+      "Security and continuity validation"
+    ],
+    "defaultPrompt": [
+      "Configure a cognitive system for this company.",
+      "Inspect this company environment in read-only mode.",
+      "Validate this generated cognitive-system package."
+    ]
+  }
+}

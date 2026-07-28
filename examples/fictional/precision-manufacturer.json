@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "id": "fictional-precision-manufacturer",
+    "official_name": "Fictional Precision Manufacturer",
+    "industry": "Manufacturing",
+    "markets": ["Central America"]
+  },
+  "stakeholders": [
+    {
+      "id": "operations-lead",
+      "name": "Morgan Example",
+      "role": "Operations Lead",
+      "authority": ["approve_architecture", "approve_inventory_alerts"]
+    }
+  ],
+  "documents": [
+    {
+      "id": "inventory-policy",
+      "title": "Fictional Inventory Policy",
+      "classification": "approved_operational",
+      "authority": "operations-lead",
+      "facts": {
+        "critical_processes": "Inventory threshold monitoring"
+      }
+    }
+  ],
+  "processes": [
+    {
+      "id": "inventory-monitoring-process",
+      "objective": "Detect inventory shortages"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "inventory-threshold-monitoring",
+      "objective": "Check inventory thresholds and draft alerts",
+      "frequency": "recurring",
+      "procedure_defined": true,
+      "ordered_states": false,
+      "external_action": true,
+      "scheduled": true,
+      "risk": "medium",
+      "requires_persistent_specialization": false,
+      "temporary_delegation": false
+    }
+  ],
+  "governance": {
+    "approval_levels": ["read_only", "recommendation", "draft", "explicit_approval"]
+  }
+}

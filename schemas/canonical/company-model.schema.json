@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nxcrea.local/schemas/nxeca/company-model-1.0.json",
+  "title": "NXECA Canonical Company Model",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "company",
+    "stakeholders",
+    "documents",
+    "processes",
+    "capabilities",
+    "governance"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "company": {
+      "type": "object",
+      "required": ["id", "official_name", "industry", "markets"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "official_name": {"type": "string", "minLength": 1},
+        "industry": {"type": "string", "minLength": 1},
+        "markets": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "stakeholders": {"type": "array", "items": {"type": "object", "required": ["id"]}},
+    "documents": {"type": "array", "items": {"type": "object", "required": ["id"]}},
+    "processes": {"type": "array", "items": {"type": "object", "required": ["id"]}},
+    "capabilities": {"type": "array", "items": {"type": "object", "required": ["id"]}},
+    "governance": {"type": "object"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NXECA Platform Adapter Manifest",
+  "type": "object",
+  "required": [
+    "adapter",
+    "adapter_version",
+    "canonical_schema_version",
+    "canonical_digest",
+    "capabilities",
+    "degradation_policy"
+  ],
+  "properties": {
+    "adapter": {"type": "string"},
+    "adapter_version": {"type": "string"},
+    "canonical_schema_version": {"type": "string"},
+    "canonical_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "capabilities": {"type": "object"},
+    "degradation_policy": {"type": "string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "NX Enterprise Cognitive Architect"
+  short_description: "Build governed company cognitive systems"
+  default_prompt: "Use $nx-enterprise-cognitive-architect to inspect and architect this company system."
+policy:
+  allow_implicit_invocation: true

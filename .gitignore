@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated client systems and local evidence
+generated/
+client-packages/
+validation-output/
+research/private/
+
+# Credentials and sensitive state
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials*
+secrets*
+oauth*
+*.sqlite
+*.db
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NXECA Architecture Decision",
+  "type": "object",
+  "required": [
+    "capability_id",
+    "primary_component",
+    "components",
+    "approval",
+    "rationale",
+    "alternatives_rejected"
+  ],
+  "properties": {
+    "capability_id": {"type": "string"},
+    "primary_component": {"type": "string"},
+    "components": {"type": "array", "items": {"type": "string"}},
+    "approval": {"type": "string"},
+    "rationale": {"type": "string", "minLength": 1},
+    "alternatives_rejected": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

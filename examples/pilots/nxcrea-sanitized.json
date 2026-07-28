@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "company": {
+    "id": "nxcrea-sanitized-pilot",
+    "official_name": "NX CREA AI Solutions — Sanitized Pilot",
+    "industry": "AI and Digital Systems Consulting",
+    "markets": ["Costa Rica", "International"]
+  },
+  "stakeholders": [
+    {
+      "id": "sanitized-owner-role",
+      "name": "Authorized NX CREA Owner",
+      "role": "Owner",
+      "authority": [
+        "approve_architecture",
+        "approve_generation",
+        "approve_integrations"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "sanitized-operating-reference",
+      "title": "Sanitized Fictional Operating Reference",
+      "classification": "reference",
+      "authority": "sanitized-owner-role",
+      "fictional": true,
+      "facts": {
+        "mission": "Design governed AI and digital operating systems.",
+        "strategic_priorities": "Reusable delivery quality and client isolation.",
+        "prohibited_actions": "Never copy one client's data into another project."
+      }
+    }
+  ],
+  "processes": [
+    {
+      "id": "sanitized-project-audit",
+      "objective": "Inspect an inherited project before modification"
+    },
+    {
+      "id": "sanitized-delivery-review",
+      "objective": "Validate deliverables before handoff"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "sanitized-project-readiness",
+      "objective": "Audit project readiness and produce evidence",
+      "frequency": "recurring",
+      "procedure_defined": true,
+      "ordered_states": true,
+      "external_action": false,
+      "scheduled": false,
+      "risk": "medium",
+      "requires_persistent_specialization": false,
+      "temporary_delegation": false
+    },
+    {
+      "id": "sanitized-monthly-review",
+      "objective": "Review the cognitive ecosystem in read-only mode",
+      "frequency": "recurring",
+      "procedure_defined": true,
+      "ordered_states": false,
+      "external_action": false,
+      "scheduled": true,
+      "risk": "low",
+      "requires_persistent_specialization": false,
+      "temporary_delegation": false
+    }
+  ],
+  "governance": {
+    "approval_levels": [
+      "read_only",
+      "recommendation",
+      "draft",
+      "explicit_approval",
+      "human_only",
+      "prohibited"
+    ]
+  }
+}
