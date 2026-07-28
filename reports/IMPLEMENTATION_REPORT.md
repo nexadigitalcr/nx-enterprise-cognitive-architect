@@ -32,6 +32,20 @@
 - Monthly review target digest before/after: `98e106558707196edb723e39db6c20ef649d67435e0338c85cc91a7a4d2baed0`.
 - Monthly review target unchanged: `true`.
 
+## Publication and installation verification
+
+- Public repository: `https://github.com/nexadigitalcr/nx-enterprise-cognitive-architect`.
+- Published tag and release: `v0.1.0`.
+- Official Git-backed marketplace: `nxcrea-public`.
+- Installed plugin: `nx-enterprise-cognitive-architect`, version `0.1.0`, enabled.
+- Installed Skills recognized: `6/6`.
+- Controlled Codex CLI smoke test: passed in an empty fictional workspace with
+  sandbox `read-only`.
+- The installed main Skill began discovery, stated the current phase, preserved
+  unknowns, and asked one adaptive stakeholder-authorization question.
+- The fictional workspace remained empty and no generated company output was
+  written into the Architect core.
+
 ## Human approval still required
 
 - Authenticating services or connecting accounts, MCP servers, connectors, or real data.

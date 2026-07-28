@@ -6,7 +6,7 @@
 | --- | --- |
 | Owner | NX CREA AI Solutions |
 | Version | `0.1.0` |
-| Status | Functional MVP — locally implemented and tested; real integrations remain controlled |
+| Status | Published and operationally verified MVP; real integrations remain controlled |
 | License | Proprietary controlled-use license |
 | First adapter | Codex |
 
@@ -35,7 +35,7 @@ Companies do not need the same AI architecture. Copying a generic agent hierarch
 | Secret-pattern and document-injection controls | **Implemented and tested** |
 | Package integrity validation | **Implemented and tested** |
 | Read-only monthly review | **Implemented and tested** |
-| Interactive plugin behavior in a real Codex installation | **Pending final environment verification** |
+| Interactive plugin behavior in Codex CLI `0.145.0` | **Installed and smoke-tested** |
 | Real connectors, MCP servers, accounts, and deployments | **Unsupported in 0.1.0** |
 | ChatGPT, Claude, Gemini, and Hermes adapters | **Planned** |
 | SaaS or multitenant hosting | **Planned, not implemented** |
@@ -291,7 +291,6 @@ tests/             Behavioral, security, CLI, and pilot tests
 
 ## Roadmap
 
-- Complete real Codex installation smoke verification.
 - Run a supervised internal NX CREA configuration beyond the sanitized fixture.
 - Add schema migrations and stronger provenance signatures.
 - Research and implement additional platform adapters.

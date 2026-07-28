@@ -28,4 +28,13 @@
 
 ## Publication
 
+- [x] Public repository created under the authorized NX CREA GitHub account.
+- [x] `main` and complete local history pushed.
+- [x] Tag and GitHub release `v0.1.0` published.
+- [x] Git-backed marketplace `nxcrea-public` installed.
+- [x] Plugin `0.1.0` recognized as installed and enabled.
+- [x] Six installed Skills validated.
+- [x] Controlled read-only Codex invocation passed.
+- [x] Existing `nxcrea-private` marketplace and Simón Architect plugin remain enabled.
+
 Do not submit to the universal plugin directory, connect real services, or deploy externally without separate explicit approval.

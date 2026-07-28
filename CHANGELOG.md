@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0 public verification
+
+- Published the public proprietary GitHub repository and release `v0.1.0`.
+- Installed through the `nxcrea-public` Git-backed Codex marketplace.
+- Verified all six installed Skills and completed a controlled read-only discovery smoke test.
+
 All notable changes to this proprietary project are recorded here.
 
 ## [0.1.0] - 2026-07-27
